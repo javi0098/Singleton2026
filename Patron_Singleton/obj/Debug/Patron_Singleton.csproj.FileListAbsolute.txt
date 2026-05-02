@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\bin\Debug\Patron_Singleton.exe.config
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\bin\Debug\Patron_Singleton.exe
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\bin\Debug\Patron_Singleton.pdb
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.Form1.resources
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.FormPrincipal.resources
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.Properties.Resources.resources
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.exe
+C:\Users\user\source\repos\Patron_Singleton\Patron_Singleton\obj\Debug\Patron_Singleton.pdb
